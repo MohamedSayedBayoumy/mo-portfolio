@@ -1,4 +1,4 @@
-import { Icons } from "@/components/icons";
+﻿import { Icons } from "@/components/icons";
 import { HomeIcon, NotebookIcon } from "lucide-react";
 
 export const DATA = {
@@ -160,51 +160,88 @@ export const DATA = {
   ],
   projects: [
     {
-      title: "Super Jet",
-      href: "",
-      dates: "180K+ downloads",
-      active: true,
-      description:
-        "Intercity bus booking platform with trip search, interactive seat selection, online payments, and cancellations. Trusted by 180K+ users.",
-      technologies: ["Flutter", "Dart", "REST", "Mapbox", "Firebase"],
-      links: [],
-      image: "",
-      video: "",
-    },
-    {
-      title: "TDH",
+      title: "R7 — Recruitment & Workforce Operations (Saudi Arabia)",
       href: "",
       dates: "2K+ downloads",
       active: true,
       description:
-        "B2B hospitality operations app with WebSocket Push-to-Talk, geofencing, restricted WebViews, domain-verified AutoFill, and disabled OS backups.",
-      technologies: ["Flutter", "Dart", "WebSockets", "Geofencing"],
-      links: [],
-      image: "",
+        "End-to-end recruitment and workforce management platform in Saudi Arabia connecting employers with job seekers, paired with geofenced attendance, live field tracking, and real-time team voice communication.",
+      bullets: [
+        "Built the entire v2 Architecture Product end-to-end from scratch, eliminating map UI jank under heavy loads via Mapbox marker clustering, frame throttling, and batched rendering.",
+        "Engineered foreground/background location tracking and geofenced check-in/check-out attendance backed by an offline-first sync architecture that queues updates locally and reliably syncs them to the server upon reconnection.",
+        "Integrated Agora to deliver low-latency, real-time voice communication across distributed field teams.",
+        "Hardened API traffic and attendance integrity using mTLS pinning, Play Integrity, App Attest, and crypto-bound biometric authentication.",
+      ],
+      technologies: [],
+      mediaFit: "contain",
+      links: [
+        { type: "Google Play", href: "https://play.google.com/store/apps/details?id=com.recruitment.r7" },
+        { type: "App Store", href: "https://apps.apple.com/eg/app/recrutementseven/id1672943116" },
+      ],
+      image: "/applications/r7.webp",
+      video: "/applications/r7.mp4",
+    },
+    {
+      title: "TDH (TeamStream)",
+      href: "",
+      dates: "",
+      active: true,
+      description:
+        "B2B hotel operations platform (2K+ downloads across Android & iOS) managing room bookings, housekeeping verification, kitchen inventory, and real-time staff coordination.",
+      bullets: [
+        "Owned four core operational modules: room booking, housekeeping scheduling with photo/video verification, supply requests, and kitchen inventory tracking.",
+        "Implemented an offline-first workflow persisting staff actions locally and syncing queued actions via WorkManager when connectivity returns, while offloading heavy operations to Dart Isolates.",
+        "Built real-time internal staff chat using Pusher (WebSockets) and integrated OneSignal for operational push notifications.",
+      ],
+      technologies: [],
+      mediaFit: "contain",
+      links: [
+        { type: "Google Play", href: "https://play.google.com/store/apps/details?id=tech.tdh.teamstream" },
+        { type: "App Store", href: "https://apps.apple.com/us/app/teamstream/id6748911105" },
+      ],
+      image: "/applications/tdh.webp",
       video: "",
     },
     {
       title: "Monglish",
       href: "",
-      dates: "3K+ downloads",
+      dates: "",
       active: true,
       description:
-        "EdTech learning platform delivering offline course materials, secure exam flows, and deep-link navigation guards.",
-      technologies: ["Flutter", "SQLite", "Pigeon", "Envelope Encryption"],
-      links: [],
-      image: "",
+        "EdTech student app for Monglish (3K+ downloads) enabling learners to track English progress, access study materials and recorded live sessions, solve quizzes, view schedules, and chat with their classes.",
+      bullets: [
+        "Built the mobile app from scratch end-to-end, covering video/material consumption, instructor feedback, quizzes, schedules, live session notifications, and class chat.",
+        "Eliminated SQLITE_BUSY write failures and UI read blocks during background sync by architecting an offline-first SQLite sync engine with WAL mode and busy_timeout.",
+        "Shrank Android release size by 90% (from 300 MB to 30 MB) via R8 shrinking and build optimization, removing install friction on low-storage devices.",
+      ],
+      technologies: [],
+      mediaFit: "cover",
+      links: [
+        { type: "Google Play", href: "https://play.google.com/store/apps/details?id=com.monglish.app" },
+        { type: "App Store", href: "https://apps.apple.com/us/app/monglish-academy/id6743313312" },
+      ],
+      image: "/applications/big_monglish.png",
       video: "",
     },
     {
-      title: "Spor Qatar",
+      title: "SPOR Qatar",
       href: "",
-      dates: "5K+ downloads, 800+ DAU",
+      dates: "5K+ downloads | 800+ DAU",
       active: true,
       description:
-        "Sports facility booking app for venue discovery and slot reservations, released via GitHub Actions and Fastlane CI/CD.",
-      technologies: ["Flutter", "Firebase", "GitHub Actions", "Fastlane"],
-      links: [],
-      image: "",
+        "Sports facility booking platform serving 800+ daily active users for venue discovery, calendar slot reservations, and online payments.",
+      bullets: [
+        "Cut recurring production crashes by 40% through Sentry tracing, root cause fixes, and core code refactoring.",
+        "Secured payment gateway checkout flows using native WKWebView security controls.",
+        "Configured CI/CD pipelines using GitHub Actions (static analysis and APK builds) and Fastlane for Google Play and App Store releases.",
+      ],
+      technologies: [],
+      mediaFit: "cover",
+      links: [
+        { type: "Google Play", href: "https://play.google.com/store/apps/details?id=com.developerinqatar.spor&hl=en_US" },
+        { type: "App Store", href: "https://apps.apple.com/us/app/spor-qatar/id1637054336" },
+      ],
+      image: "/applications/big_sporQatar.png",
       video: "",
     },
   ],
