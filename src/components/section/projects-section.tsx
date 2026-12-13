@@ -1,4 +1,4 @@
-import BlurFade from "@/components/magicui/blur-fade";
+﻿import BlurFade from "@/components/magicui/blur-fade";
 import { ProjectCard } from "@/components/project-card";
 import { DATA } from "@/data/resume";
 
@@ -28,25 +28,30 @@ export default function ProjectsSection() {
                     </div>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-start max-w-[800px] mx-auto">
-                    {DATA.projects.map((project, id) => (
-                        <BlurFade
-                            key={project.title}
-                            delay={BLUR_FADE_DELAY * 12 + id * 0.05}
-                        >
-                            <ProjectCard
-                                href={project.href}
-                                key={project.title}
-                                title={project.title}
-                                description={project.description}
-                                dates={project.dates}
-                                tags={project.technologies}
-                                bullets={project.bullets}
-                                mediaFit={project.mediaFit}
-                                image={project.image}
-                                video={project.video}
-                                links={project.links}
-                            />
-                        </BlurFade>
+                    {[0, 1].map((col) => (
+                        <div key={col} className="flex flex-col gap-4">
+                            {DATA.projects.map((project, id) =>
+                                id % 2 === col ? (
+                                    <BlurFade
+                                        key={project.title}
+                                        delay={BLUR_FADE_DELAY * 12 + id * 0.05}
+                                    >
+                                        <ProjectCard
+                                            href={project.href}
+                                            title={project.title}
+                                            description={project.description}
+                                            dates={project.dates}
+                                            tags={project.technologies}
+                                            bullets={project.bullets}
+                                            mediaFit={project.mediaFit}
+                                            image={project.image}
+                                            video={project.video}
+                                            links={project.links}
+                                        />
+                                    </BlurFade>
+                                ) : null
+                            )}
+                        </div>
                     ))}
                 </div>
             </div>
