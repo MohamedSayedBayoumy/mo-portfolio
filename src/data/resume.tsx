@@ -151,9 +151,8 @@ export const DATA = {
   education: [
     {
       school: "Ain Shams University",
-      href: "https://www.asu.edu.eg",
       degree: "Bachelor's Degree",
-      logoUrl: "",
+      logoUrl: "/applications/university.jpg",
       start: "2019",
       end: "2023",
     },
