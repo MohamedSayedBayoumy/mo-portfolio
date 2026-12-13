@@ -4,6 +4,7 @@ import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { DATA } from "@/data/resume";
 import Markdown from "react-markdown";
+import { AmbientBackground } from "@/components/ambient-background";
 import ContactSection from "@/components/section/contact-section";
 import HackathonsSection from "@/components/section/hackathons-section";
 import ProjectsSection from "@/components/section/projects-section";
@@ -13,6 +14,8 @@ const BLUR_FADE_DELAY = 0.04;
 
 export default function Page() {
   return (
+    <>
+    <AmbientBackground />
     <main className="min-h-dvh flex flex-col gap-14 relative">
       <section id="hero">
         <div className="mx-auto w-full max-w-2xl space-y-8">
@@ -150,5 +153,6 @@ export default function Page() {
         </BlurFade>
       </section>
     </main>
+    </>
   );
 }

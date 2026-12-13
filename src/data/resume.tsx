@@ -152,7 +152,7 @@ export const DATA = {
     {
       school: "Ain Shams University",
       degree: "Bachelor's Degree",
-      logoUrl: "/applications/university.jpg",
+      logoUrl: "/logos/university.jpg",
       start: "2019",
       end: "2023",
     },
@@ -244,6 +244,27 @@ export const DATA = {
       video: "",
     },
   ],
+  ambientBackground: {
+    images_about: [
+      "/ambient/about/dart.svg",
+      "/ambient/about/android.png",
+      "/ambient/about/ios.png",
+      "/ambient/about/security.svg",
+      "/ambient/about/cloud.png",
+    ] as readonly string[],
+    images_work: [
+      "/logos/inote.jpg",
+      "/logos/softlock.jpg",
+      "/logos/starttech.jpg",
+      "/logos/trinavo.jpg",
+    ] as readonly string[],
+    images_projects: [
+      "/applications/r7.webp",
+      "/applications/tdh.webp",
+      "/applications/monglish.webp",
+      "/applications/sporQatar.webp",
+    ] as readonly string[],
+  },
   hackathons: [] as {
     title: string;
     dates: string;
